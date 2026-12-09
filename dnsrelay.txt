@@ -1,0 +1,5 @@
+# Local name table: <IP> <name> [alias ...]
+# An address of 0.0.0.0 marks the name as nonexistent (answered with NXDOMAIN).
+127.0.0.1   localhost
+192.168.1.1 www.example.com example.com
+0.0.0.0     blocked.example.com
